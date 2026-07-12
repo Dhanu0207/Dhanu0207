@@ -9,7 +9,7 @@
 
 ### Tech Stack
 
-* **Languages:** Java, Python, JavaScript, SQL
+* **Languages:** Java, Python, JavaScript, SQL,Python
 * **Backend:** Spring Boot, Spring Security, JPA/Hibernate, REST APIs
 * **Frontend:** React, HTML, CSS, Tailwind CSS
 * **Database:** MySQL, PostgreSQL
