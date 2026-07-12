@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there 👋 I'm Dhanush
 
-<!--
-**Dhanu0207/Dhanu0207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate Full Stack Developer & AI Enthusiast
+🎓 B.Tech CSE Student (3rd Year)
+☕ Learning Java, Spring Boot, React, MySQL & System Design
+🤖 Exploring Artificial Intelligence and Machine Learning
+🚀 Building real-world projects to solve practical problems
+📚 Consistently improving through DSA, backend development, and open-source learning
 
-Here are some ideas to get you started:
+### Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Languages:** Java, Python, JavaScript, SQL
+* **Backend:** Spring Boot, Spring Security, JPA/Hibernate, REST APIs
+* **Frontend:** React, HTML, CSS, Tailwind CSS
+* **Database:** MySQL, PostgreSQL
+* **Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA, VS Code
+
+### Current Focus
+
+* Mastering Java Backend Development
+* Building scalable Full Stack applications
+* Solving Data Structures & Algorithms problems
+* Preparing for Software Engineering roles
+* Learning AI integration into web applications
+
+### Motto
+
+> *"Discipline builds the future that motivation only dreams about."*
+
+⭐ Always learning. Always building. Always improving.
